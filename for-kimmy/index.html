@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For My Kimmy</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Noto+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="loading" class="screen">
+  <h1>my heart</h1>
+  <div class="bouquet">
+    <span>🌼</span><span>🌹</span><span>🌻</span>
+    <span>🌷</span><span>🌸</span><span>🌺</span>
+    <div class="wrap"></div><b>🎀</b>
+  </div>
+  <p>LOADING</p>
+  <div class="bar"><i></i></div>
+  <button id="open" hidden>Tap to open ♥</button>
+</section>
+
+<div id="player" hidden>
+  <div class="vinyl"></div>
+  <div><small>OUR SONG</small><strong>I Wanna Be Yours</strong></div>
+  <button id="toggle" aria-label="Play or pause">▶</button>
+</div>
+
+<section id="lock" class="screen" hidden>
+  <div class="paper">
+    <div class="icon">🔒</div>
+    <h2>Welcome, My Kimmy</h2>
+    <p class="sub">a little secret...</p>
+    <div id="dots"><i></i><i></i><i></i><i></i></div>
+    <div id="keys"></div>
+  </div>
+</section>
+
+<main id="home" hidden>
+  <p class="for">FOR MY KIMMY · FROM MAKOY</p>
+  <h1>Songs for you</h1>
+
+  <div class="cassette" role="button" tabindex="0" aria-label="Play or pause the cassette">
+    <div class="label">
+      <span>Songs for you</span>
+      <div class="window"><i class="reel"></i><em></em><i class="reel"></i></div>
+      <div class="leaves">🌿 🌱 💐 🌱 🌿</div>
+    </div>
+    <div class="base">● ▪ ✚ ▪ ●</div>
+  </div>
+
+  <ol>
+    <li><span>01</span><div><strong>Perfect</strong><small>Ed Sheeran</small></div>
+      <button class="track" data-src="music/perfect.mp3" aria-label="Play Perfect">▶</button></li>
+    <li><span>02</span><div><strong>Just the Way You Are</strong><small>Bruno Mars</small></div>
+      <button class="track" data-src="music/just-the-way-you-are.mp3" aria-label="Play Just the Way You Are">▶</button></li>
+  </ol>
+  <input id="seek" type="range" value="0" max="100" step="0.1" aria-label="Song position">
+  <p id="now">Tap the cassette or a song to play</p>
+
+  <article class="note">
+    <small>LINER NOTE</small>
+    <div id="preview"></div>
+  </article>
+
+  <button id="heart" aria-label="Open the full letter">♥</button>
+  <button id="more">There's more here</button>
+</main>
+
+<dialog id="letter">
+  <button id="close" aria-label="Close letter">✕</button>
+  <div id="full">
+<p>Hi pabi, Happy Monthsarry  another month with you my palangga, i hope more months and years to come sa atoa, i hope na inig mabasa nimo  ni mawala ang kaguol ug kalain nga gibati nimo gahapon and gabii. i admit taas kog emosyon tungod sa dula pero it doesn't mean nga mu stop ko from making efforts sa atong monthsarry. gaaway mn ta or okay mn ta always nko ipa feel nimo nga love kaayo tka.</p>
+<p>these past few days gyd sa kay daghan nahitabo as well as gasugod napd ta nga di na magkasinabtanay, pero i took my time to reflect and think gyd no and i saw nga mali jd nko labi na sa dula kay dali kayko ma irita, so i took my time para maka huna-huna ganina and i regret nga nasuko ko nimo bahin sa dula, we play to enjoy mn unta pero tungod sa gusto gyd madaog, nawala na ang enjoyment mairita na hinuon.</p>
+<p>thank you, pabi sa mga effort and also for giving me pila na ka chances sa, i know daghan jd kaayo kog mga sala, and na disappoint pd tka, pero mas gipili nimo nga magpabilin sa akoa. thank you pd for taking such risk para lng ma ease akong huna-huna, daghan kaykag gibuhat para nato, pabi dili na nko isa isahon because daghan mn kaayo kag gibuhat para nato so i would like to thank youuuu my love, i love youuu soo muchh.</p>
+<p>i would like to apologize pd diay pabi tungod sa nahitabo dili lng karon kundi sa mga niaging adlaw napd sa, sorry i know dili sayun sa imohang part, labi na kay kabalo ko grabe jd ko ka hard i handle, and about pd sakong behavior lately nga dali ra masuko sorry about that pabi, i should control my emotion gyd dapat labi na if ikaw akong kauban, and I would like to apologize pd if ever naka feel ka na gi pressure tka, it was never my intention to hurt you, dam.</p>
+<p>i am sincerely here to ask for your forgiveness, dambaby. I LOVE YOUUUUUU SO DAMN MUCH. HAPPY MONTHSARRY MY LOVE</p>
+  </div>
+</dialog>
+
+<audio id="theme" src="music/i-wanna-be-yours.mp3" loop preload="auto"></audio>
+<audio id="song"></audio>
+<script src="script.js"></script>
+</body>
+</html>
